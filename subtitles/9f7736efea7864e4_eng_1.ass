@@ -1,0 +1,357 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:04.25,Default,,0,0,0,,Well?\NCan you do it?
+Dialogue: 0,0:00:04.25,0:00:06.25,Default,,0,0,0,,Of course I can!
+Dialogue: 0,0:00:06.26,0:00:09.76,Default,,0,0,0,,It's my first job for you,\Nso I'll take one gold as payment.
+Dialogue: 0,0:00:09.76,0:00:12.76,Default,,0,0,0,,I'd like three silvers now for my advance.
+Dialogue: 0,0:00:13.01,0:00:13.76,Default,,0,0,0,,Of course!
+Dialogue: 0,0:00:14.52,0:00:18.77,Default,,0,0,0,,Er, how long will you need\Nfor the investigation?
+Dialogue: 0,0:00:19.27,0:00:20.52,Default,,0,0,0,,Let's see...
+Dialogue: 0,0:00:21.23,0:00:22.98,Default,,0,0,0,,Meet me back here in five days.
+Dialogue: 0,0:00:23.23,0:00:25.23,Default,,0,0,0,,Huh?! That soon?!
+Dialogue: 0,0:00:25.73,0:00:27.23,Default,,0,0,0,,No worries, kid.
+Dialogue: 0,0:00:27.24,0:00:30.74,Default,,0,0,0,,This sort of intel\Ngathering is our specialty.
+Dialogue: 0,0:00:32.49,0:01:59.87,Default,,0,0,0,,[Title Song Playing]
+Dialogue: 0,0:02:05.25,0:02:07.50,Default,,0,0,0,,Dang, what a meal!
+Dialogue: 0,0:02:07.50,0:02:10.50,Default,,0,0,0,,Charlotte, you have to leave\Nsome for the others!
+Dialogue: 0,0:02:10.63,0:02:12.47,Default,,0,0,0,,They can just order more!
+Dialogue: 0,0:02:12.51,0:02:14.18,Default,,0,0,0,,Go on, help yourself!
+Dialogue: 0,0:02:15.01,0:02:18.51,Default,,0,0,0,,Sheesh, that was a long bathroom break.
+Dialogue: 0,0:02:18.51,0:02:20.26,Default,,0,0,0,,Well...
+Dialogue: 0,0:02:20.27,0:02:24.27,Default,,0,0,0,,As it happens, we ran into\Nthe leader of Shadow!
+Dialogue: 0,0:02:24.27,0:02:27.98,Default,,0,0,0,,Lord Ars successfully got\Nthem to take our request.
+Dialogue: 0,0:02:27.98,0:02:31.48,Default,,0,0,0,,Huh? You guys did all that without me?
+Dialogue: 0,0:02:31.49,0:02:32.99,Default,,0,0,0,,I wanted to meet the guy myself.
+Dialogue: 0,0:02:32.99,0:02:33.49,Default,,0,0,0,,Right?
+Dialogue: 0,0:02:33.49,0:02:35.24,Default,,0,0,0,,Yes, I was quite curious.
+Dialogue: 0,0:02:35.24,0:02:36.49,Default,,0,0,0,,Here you are!
+Dialogue: 0,0:02:36.49,0:02:38.49,Default,,0,0,0,,On the house, just for you!
+Dialogue: 0,0:02:38.49,0:02:40.24,Default,,0,0,0,,Do take your time!
+Dialogue: 0,0:02:40.49,0:02:42.24,Default,,0,0,0,,Hey, that's nice of you.
+Dialogue: 0,0:02:42.25,0:02:43.75,Default,,0,0,0,,It's all been delicious!
+Dialogue: 0,0:02:43.75,0:02:45.00,Default,,0,0,0,,Thank you kindly!
+Dialogue: 0,0:02:46.50,0:02:48.00,Default,,0,0,0,,Now, if you'll excuse me!
+Dialogue: 0,0:02:53.01,0:02:54.76,Default,,0,0,0,,I-Incredible...
+Dialogue: 0,0:02:55.26,0:03:00.52,Default,,0,0,0,,I'd never have guessed Famme was\Na man if I hadn't seen his status.
+Dialogue: 0,0:03:08.48,0:03:09.73,Default,,0,0,0,,Pardon us.
+Dialogue: 0,0:03:10.23,0:03:12.23,Default,,0,0,0,,Hey, glad you made it.
+Dialogue: 0,0:03:12.48,0:03:13.23,Default,,0,0,0,,Oh?
+Dialogue: 0,0:03:13.40,0:03:15.99,Default,,0,0,0,,The other members\Nof your gang aren't here?
+Dialogue: 0,0:03:16.41,0:03:19.16,Default,,0,0,0,,They're off on other jobs.
+Dialogue: 0,0:03:19.24,0:03:21.49,Default,,0,0,0,,Investigations take a lot of manpower.
+Dialogue: 0,0:03:21.74,0:03:23.49,Default,,0,0,0,,I suppose they would...
+Dialogue: 0,0:03:24.00,0:03:27.50,Default,,0,0,0,,Who did the investigation for my request?
+Dialogue: 0,0:03:27.50,0:03:28.50,Default,,0,0,0,,Just me!
+Dialogue: 0,0:03:28.50,0:03:30.50,Default,,0,0,0,,J-Just you?!
+Dialogue: 0,0:03:30.50,0:03:34.25,Default,,0,0,0,,Well, it sounded interesting enough,\Nso I took care of it on my own.
+Dialogue: 0,0:03:34.63,0:03:36.26,Default,,0,0,0,,I get it!
+Dialogue: 0,0:03:36.38,0:03:40.68,Default,,0,0,0,,It's his incredible skill that makes him\NShadow's preeminent member.
+Dialogue: 0,0:03:40.89,0:03:45.23,Default,,0,0,0,,That explains why he's the boss\Ndespite a mediocre Leadership score.
+Dialogue: 0,0:03:45.35,0:03:47.56,Default,,0,0,0,,Well, let's get down to business.
+Dialogue: 0,0:03:47.77,0:03:49.98,Default,,0,0,0,,The investigation was a success.
+Dialogue: 0,0:03:49.98,0:03:52.73,Default,,0,0,0,,Was it?\NThank you so much!
+Dialogue: 0,0:03:52.98,0:03:56.98,Default,,0,0,0,,Only natural,\Nsince I handled it personally.
+Dialogue: 0,0:03:57.24,0:04:00.99,Default,,0,0,0,,But how did you finish so quickly?
+Dialogue: 0,0:04:02.24,0:04:04.24,Default,,0,0,0,,That's a trade secret.
+Dialogue: 0,0:04:05.66,0:04:10.54,Default,,0,0,0,,Now, let me explain to you why\NPlena District won't side with Couran.
+Dialogue: 0,0:04:11.00,0:04:13.25,Default,,0,0,0,,I got my hands on something interesting.
+Dialogue: 0,0:04:13.75,0:04:14.75,Default,,0,0,0,,Have a look.
+Dialogue: 0,0:04:20.51,0:04:22.51,Default,,0,0,0,,It's a pact!
+Dialogue: 0,0:04:23.22,0:04:27.97,Default,,0,0,0,,It bears the signatures and seals of\Nnobles who've sided with Prince Vasmarque.
+Dialogue: 0,0:04:28.02,0:04:31.23,Default,,0,0,0,,All the signatories would\Nhave a copy of this, then?
+Dialogue: 0,0:04:31.73,0:04:34.98,Default,,0,0,0,,It includes Plena's signature and seal.
+Dialogue: 0,0:04:34.98,0:04:36.98,Default,,0,0,0,,But what does it--
+Dialogue: 0,0:04:38.24,0:04:40.49,Default,,0,0,0,,Is that the mark of Masa District?
+Dialogue: 0,0:04:40.49,0:04:43.99,Default,,0,0,0,,Where's Masa District again?
+Dialogue: 0,0:04:43.99,0:04:47.24,Default,,0,0,0,,It's situated in the west, like us.
+Dialogue: 0,0:04:47.75,0:04:50.00,Default,,0,0,0,,Masa District has a large population
+Dialogue: 0,0:04:50.00,0:04:52.25,Default,,0,0,0,,and one of the continent's\Nbiggest infantries,
+Dialogue: 0,0:04:52.25,0:04:55.50,Default,,0,0,0,,on par with that of Missian's\Ncapital, Arcantez.
+Dialogue: 0,0:04:56.00,0:05:01.01,Default,,0,0,0,,They'll be a powerful ally\Nto whichever side they take.
+Dialogue: 0,0:05:01.51,0:05:06.77,Default,,0,0,0,,Luckily, Masa District has chosen\NPrince Couran, as we have.
+Dialogue: 0,0:05:07.02,0:05:12.28,Default,,0,0,0,,Yet here is the mark of Masa District on a\Npledge of support for Prince Vasmarque.
+Dialogue: 0,0:05:12.27,0:05:14.73,Default,,0,0,0,,D-Do you think...
+Dialogue: 0,0:05:14.73,0:05:20.74,Default,,0,0,0,,If this pact is genuine, it means\Nthat Masa District has betrayed us.
+Dialogue: 0,0:05:20.74,0:05:22.24,Default,,0,0,0,,B-Betrayed us?
+Dialogue: 0,0:05:22.99,0:05:24.24,Default,,0,0,0,,Why would they do that?
+Dialogue: 0,0:05:24.74,0:05:26.49,Default,,0,0,0,,That I don't know.
+Dialogue: 0,0:05:26.99,0:05:30.74,Default,,0,0,0,,At this rate, even if we invade Plena,
+Dialogue: 0,0:05:30.75,0:05:33.75,Default,,0,0,0,,Masa could mobilize and\Nundermine our encirclement.
+Dialogue: 0,0:05:33.75,0:05:37.75,Default,,0,0,0,,Or worse, they could attack\Nfrom behind and take us out.
+Dialogue: 0,0:05:38.01,0:05:42.76,Default,,0,0,0,,That would certainly tip the scale\Nwildly in Vasmarque's favor.
+Dialogue: 0,0:05:42.76,0:05:48.52,Default,,0,0,0,,Plena District has likely determined\Nthat siding with Couran wouldn't be good.
+Dialogue: 0,0:05:48.52,0:05:50.77,Default,,0,0,0,,Explains why they won't play along.
+Dialogue: 0,0:05:52.52,0:05:54.98,Default,,0,0,0,,Can you confirm that this pact is genuine?
+Dialogue: 0,0:05:55.98,0:05:58.23,Default,,0,0,0,,You said it was a trade secret,
+Dialogue: 0,0:05:58.23,0:06:01.73,Default,,0,0,0,,but it can't be so easy to obtain\Na document of this import.
+Dialogue: 0,0:06:02.49,0:06:08.00,Default,,0,0,0,,I don't share my methods with anyone,\Neven my most trusted colleagues.
+Dialogue: 0,0:06:09.24,0:06:16.75,Default,,0,0,0,,But I assure you I found that in\NCastle Plena, where the headman lives.
+Dialogue: 0,0:06:21.76,0:06:23.01,Default,,0,0,0,,Understood!
+Dialogue: 0,0:06:26.76,0:06:28.51,Default,,0,0,0,,Forgive me for doubting you.
+Dialogue: 0,0:06:29.26,0:06:31.51,Default,,0,0,0,,No worries!\NIt's all business.
+Dialogue: 0,0:06:32.52,0:06:34.77,Default,,0,0,0,,That sums up my investigation.
+Dialogue: 0,0:06:34.77,0:06:36.73,Default,,0,0,0,,You can take the pact with you.
+Dialogue: 0,0:06:37.23,0:06:39.48,Default,,0,0,0,,Famme's so cool!
+Dialogue: 0,0:06:39.98,0:06:44.74,Default,,0,0,0,,It must take unbelievable skill to acquire\Nsomething so important so quick!
+Dialogue: 0,0:06:44.74,0:06:47.54,Default,,0,0,0,,And he can disguise himself\Nflawlessly as a woman!
+Dialogue: 0,0:06:47.53,0:06:48.99,Default,,0,0,0,,He's a real ninja!
+Dialogue: 0,0:06:48.99,0:06:50.99,Default,,0,0,0,,He's like Hattori Hanzo!
+Dialogue: 0,0:06:50.99,0:06:53.99,Default,,0,0,0,,Oh, let me settle your payment.
+Dialogue: 0,0:06:54.00,0:06:55.25,Default,,0,0,0,,Save your money.
+Dialogue: 0,0:06:56.00,0:06:59.00,Default,,0,0,0,,I was pretty rude to you before, after all.
+Dialogue: 0,0:06:59.00,0:07:02.75,Default,,0,0,0,,But you got us more than what we asked for.
+Dialogue: 0,0:07:02.76,0:07:05.51,Default,,0,0,0,,Nah! Consider it an\Napology for the other day...
+Dialogue: 0,0:07:05.93,0:07:08.02,Default,,0,0,0,,and an investment in the future.
+Dialogue: 0,0:07:11.27,0:07:12.52,Default,,0,0,0,,Understood!
+Dialogue: 0,0:07:12.52,0:07:16.52,Default,,0,0,0,,Please let me pay you extra\Nfor the next job, then.
+Dialogue: 0,0:07:16.52,0:07:18.98,Default,,0,0,0,,I can't thank you enough for this!
+Dialogue: 0,0:07:19.23,0:07:21.73,Default,,0,0,0,,Sure!\NSee you again!
+Dialogue: 0,0:07:21.98,0:07:27.24,Default,,0,0,0,,Rietz, we should inform Lord Lumeire\Nof Masa's betrayal at once.
+Dialogue: 0,0:07:27.24,0:07:27.74,Default,,0,0,0,,Right!
+Dialogue: 0,0:07:30.49,0:07:33.74,Default,,0,0,0,,I hope it's that simple, anyway.
+Dialogue: 0,0:07:36.42,0:07:39.42,Default,,0,0,0,,Masa District is siding\Nwith Prince Vasmarque?!
+Dialogue: 0,0:07:40.00,0:07:42.50,Default,,0,0,0,,Is this pact genuine?
+Dialogue: 0,0:07:42.96,0:07:47.01,Default,,0,0,0,,I have it on good authority that it came\Nfrom the Plena headman's residence.
+Dialogue: 0,0:07:47.51,0:07:48.76,Default,,0,0,0,,I see!
+Dialogue: 0,0:07:50.01,0:07:54.26,Default,,0,0,0,,Masa's headman has always thought\Nvery highly of Prince Couran.
+Dialogue: 0,0:07:54.77,0:07:57.27,Default,,0,0,0,,But if this document is authentic,
+Dialogue: 0,0:07:57.27,0:08:00.98,Default,,0,0,0,,getting Plena on our side\Nwill be no mean feat.
+Dialogue: 0,0:08:01.23,0:08:06.24,Default,,0,0,0,,Menas, take this document to\NTorbequista and Coumeire at once.
+Dialogue: 0,0:08:06.24,0:08:06.74,Default,,0,0,0,,My lord!
+Dialogue: 0,0:08:07.49,0:08:09.99,Default,,0,0,0,,Ars, you've done well.
+Dialogue: 0,0:08:09.99,0:08:16.00,Default,,0,0,0,,Without you, we'd have found ourselves\Nin a grave state of affairs.
+Dialogue: 0,0:08:16.00,0:08:17.25,Default,,0,0,0,,I thank you.
+Dialogue: 0,0:08:17.50,0:08:21.25,Default,,0,0,0,,Well, a mercenary\Nleader did all the work...
+Dialogue: 0,0:08:22.00,0:08:26.51,Default,,0,0,0,,Still, Plena is the least\Nof our worries now.
+Dialogue: 0,0:08:26.51,0:08:28.26,Default,,0,0,0,,I need to consult with Prince Couran.
+Dialogue: 0,0:08:28.26,0:08:31.01,Default,,0,0,0,,Ars, I'd like your help, as well.
+Dialogue: 0,0:08:31.01,0:08:32.26,Default,,0,0,0,,Wait a moment.
+Dialogue: 0,0:08:33.51,0:08:37.01,Default,,0,0,0,,There's something amiss with this pact.
+Dialogue: 0,0:08:37.02,0:08:38.69,Default,,0,0,0,,There is?
+Dialogue: 0,0:08:38.69,0:08:42.74,Default,,0,0,0,,The signature and seal of\NMasa District aren't quite right.
+Dialogue: 0,0:08:43.98,0:08:45.73,Default,,0,0,0,,Follow me, please.
+Dialogue: 0,0:08:46.24,0:08:49.74,Default,,0,0,0,,The seal of Masa's headman\Nis a circle inside a hexagon,
+Dialogue: 0,0:08:49.74,0:08:53.99,Default,,0,0,0,,with a pentagram drawn inside that circle.
+Dialogue: 0,0:08:54.24,0:08:56.99,Default,,0,0,0,,Compare these two seals.
+Dialogue: 0,0:08:57.00,0:09:00.00,Default,,0,0,0,,At a glance, it looks correct, but...
+Dialogue: 0,0:09:00.75,0:09:01.75,Default,,0,0,0,,Wait!
+Dialogue: 0,0:09:02.00,0:09:05.75,Default,,0,0,0,,The circle's not as it should be, is it?
+Dialogue: 0,0:09:06.26,0:09:09.76,Default,,0,0,0,,The hexagon looks a bit too small, as well.
+Dialogue: 0,0:09:09.76,0:09:12.26,Default,,0,0,0,,The signature is also a close match,
+Dialogue: 0,0:09:12.26,0:09:15.01,Default,,0,0,0,,but there are discrepancies\Nin the handwriting.
+Dialogue: 0,0:09:15.01,0:09:18.51,Default,,0,0,0,,That said, I believe the other\Nseals and signatures are genuine.
+Dialogue: 0,0:09:18.52,0:09:20.27,Default,,0,0,0,,Does that mean...
+Dialogue: 0,0:09:20.52,0:09:26.73,Default,,0,0,0,,Masa District's seal and signature\Non this pact may be a forgery.
+Dialogue: 0,0:09:26.73,0:09:27.98,Default,,0,0,0,,I see!
+Dialogue: 0,0:09:27.99,0:09:32.74,Default,,0,0,0,,So Plena was deceived into believing\Nthat Masa betrayed us,
+Dialogue: 0,0:09:32.74,0:09:35.24,Default,,0,0,0,,thus they've sided with Prince Vasmarque?
+Dialogue: 0,0:09:36.99,0:09:39.49,Default,,0,0,0,,Menas has a very discerning eye.
+Dialogue: 0,0:09:39.50,0:09:41.00,Default,,0,0,0,,You can take him at his word.
+Dialogue: 0,0:09:41.50,0:09:44.75,Default,,0,0,0,,Menas has a skill like that?
+Dialogue: 0,0:09:45.34,0:09:51.39,Default,,0,0,0,,My Appraisal lets me see stats,\Nbut it doesn't show me special skills.
+Dialogue: 0,0:09:51.59,0:09:55.30,Default,,0,0,0,,I should try not to assume\Nthat I'm getting the full picture.
+Dialogue: 0,0:09:56.26,0:10:00.01,Default,,0,0,0,,But why push a lie that\Nwould eventually come to light?
+Dialogue: 0,0:10:00.52,0:10:02.77,Default,,0,0,0,,To buy time, perhaps?
+Dialogue: 0,0:10:02.77,0:10:04.98,Default,,0,0,0,,Yes, that's what I think.
+Dialogue: 0,0:10:06.73,0:10:11.99,Default,,0,0,0,,We'll attack Plena,\Nand Plena will fight back.
+Dialogue: 0,0:10:11.99,0:10:15.99,Default,,0,0,0,,But Plena will inevitably fall\Nto our superior forces.
+Dialogue: 0,0:10:15.99,0:10:21.50,Default,,0,0,0,,So all that matters to them is having\NPlena on their side in the interim.
+Dialogue: 0,0:10:22.00,0:10:27.01,Default,,0,0,0,,If they regard Plena as disposable,\Nthen their real goal must be...
+Dialogue: 0,0:10:27.25,0:10:31.25,Default,,0,0,0,,Of course!\NThe explosion magistones.
+Dialogue: 0,0:10:31.51,0:10:33.51,Default,,0,0,0,,What are those?
+Dialogue: 0,0:10:33.93,0:10:38.52,Default,,0,0,0,,Extremely valuable magic stones that,\Nwithin Missian, are only found in Plena,
+Dialogue: 0,0:10:38.51,0:10:45.27,Default,,0,0,0,,and in only three other districts across\Nthe entire continent of Summerforth.
+Dialogue: 0,0:10:45.27,0:10:50.23,Default,,0,0,0,,When refined, explosion magistones\Nallow for the use of powerful magic
+Dialogue: 0,0:10:50.23,0:10:53.48,Default,,0,0,0,,and can be used to make\Neven more powerful weapons.
+Dialogue: 0,0:10:53.74,0:10:55.24,Default,,0,0,0,,I see!
+Dialogue: 0,0:10:55.24,0:11:01.25,Default,,0,0,0,,So Prince Vasmarque is after Plena to\Nget as many of those magistones as he can.
+Dialogue: 0,0:11:01.50,0:11:07.01,Default,,0,0,0,,Which means that attacking Plena\Nis now out of the question.
+Dialogue: 0,0:11:08.25,0:11:09.25,Default,,0,0,0,,Why say that?
+Dialogue: 0,0:11:09.75,0:11:13.75,Default,,0,0,0,,Under other circumstances,\NPlena would have been our ally.
+Dialogue: 0,0:11:13.76,0:11:16.51,Default,,0,0,0,,If we whittle each other down by fighting,
+Dialogue: 0,0:11:17.01,0:11:19.76,Default,,0,0,0,,we'll be playing right into\NPrince Vasmarque's hands.
+Dialogue: 0,0:11:20.26,0:11:26.02,Default,,0,0,0,,I believe our only option is to tell\NPlena the truth and win them over.
+Dialogue: 0,0:11:26.52,0:11:27.98,Default,,0,0,0,,I see.
+Dialogue: 0,0:11:27.98,0:11:34.49,Default,,0,0,0,,But we've sent numerous messengers to\NPlena, and all have been turned away.
+Dialogue: 0,0:11:34.74,0:11:36.49,Default,,0,0,0,,What do we do?
+Dialogue: 0,0:11:39.07,0:11:41.16,Default,,0,0,0,,I read your letter.
+Dialogue: 0,0:11:41.33,0:11:47.09,Default,,0,0,0,,Setting aside the question of how\Nyou happened to get a copy of our pact...
+Dialogue: 0,0:11:47.25,0:11:50.25,Default,,0,0,0,,For now, I'll hear what you have to say.
+Dialogue: 0,0:11:50.50,0:11:52.25,Default,,0,0,0,,Just as I said in my letter,
+Dialogue: 0,0:11:52.25,0:11:56.25,Default,,0,0,0,,Lamberg also wishes to\Njoin Prince Vasmarque's side.
+Dialogue: 0,0:11:59.51,0:12:02.26,Default,,0,0,0,,Masa District changing sides\Nwas a huge shock to us.
+Dialogue: 0,0:12:02.76,0:12:05.01,Default,,0,0,0,,As it was to me.
+Dialogue: 0,0:12:05.43,0:12:09.02,Default,,0,0,0,,The loyalties of a force\Nas large as Masa's
+Dialogue: 0,0:12:09.02,0:12:12.98,Default,,0,0,0,,will be a critical factor\Nin the war's final outcome.
+Dialogue: 0,0:12:13.23,0:12:18.49,Default,,0,0,0,,Having learned of this, Prince Lumeire\Nintends to join Prince Vasmarque, as well.
+Dialogue: 0,0:12:18.99,0:12:19.99,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:12:20.49,0:12:24.24,Default,,0,0,0,,You mean you're a messenger\Nfrom Canarre District, then?
+Dialogue: 0,0:12:24.75,0:12:27.50,Default,,0,0,0,,For a small territory like ours,
+Dialogue: 0,0:12:27.50,0:12:30.13,Default,,0,0,0,,siding with the inevitable winner\Nis all the more important.
+Dialogue: 0,0:12:30.50,0:12:34.25,Default,,0,0,0,,I'd heard Lamberg had a new lord...
+Dialogue: 0,0:12:34.25,0:12:37.25,Default,,0,0,0,,You seem competent\Nbeyond your meager years.
+Dialogue: 0,0:12:37.76,0:12:42.52,Default,,0,0,0,,You were able to steal a\Ntightly guarded pact, after all.
+Dialogue: 0,0:12:45.27,0:12:47.02,Default,,0,0,0,,Very well!
+Dialogue: 0,0:12:47.02,0:12:50.27,Default,,0,0,0,,There's no point in\Nhiding now that it's out.
+Dialogue: 0,0:12:50.27,0:12:53.23,Default,,0,0,0,,I'll speak to Prince Vasmarque myself.
+Dialogue: 0,0:12:53.23,0:12:56.48,Default,,0,0,0,,We'll gladly accept Lamberg into our cadre.
+Dialogue: 0,0:12:56.49,0:12:58.49,Default,,0,0,0,,I'll be counting on you in the future.
+Dialogue: 0,0:12:58.74,0:13:02.24,Default,,0,0,0,,First, I'd like to confirm one last thing.
+Dialogue: 0,0:13:03.49,0:13:05.99,Default,,0,0,0,,Is the pact document genuine?
+Dialogue: 0,0:13:06.50,0:13:10.50,Default,,0,0,0,,I received it\Nfrom Lord Vasmarque personally.
+Dialogue: 0,0:13:10.50,0:13:13.00,Default,,0,0,0,,I can attest to its authenticity.
+Dialogue: 0,0:13:13.25,0:13:17.50,Default,,0,0,0,,But hasn't Masa's headman been loyal\Nto Prince Couran all this time?
+Dialogue: 0,0:13:17.51,0:13:19.51,Default,,0,0,0,,Why would he betray him now?
+Dialogue: 0,0:13:19.76,0:13:21.51,Default,,0,0,0,,This is war!
+Dialogue: 0,0:13:21.51,0:13:25.76,Default,,0,0,0,,It's not uncommon to betray former\Nallies to secure a winning position.
+Dialogue: 0,0:13:26.01,0:13:31.02,Default,,0,0,0,,But surely Masa District knows that such\Na betrayal would leave them surrounded.
+Dialogue: 0,0:13:31.02,0:13:35.48,Default,,0,0,0,,Do you know his specific reason for siding\Nwith Prince Vasmarque, despite the risk?
+Dialogue: 0,0:13:35.98,0:13:37.73,Default,,0,0,0,,Well...
+Dialogue: 0,0:13:38.24,0:13:42.49,Default,,0,0,0,,Isn't it a bit dangerous to buy into this\Nwithout knowing why he did it?
+Dialogue: 0,0:13:42.99,0:13:45.49,Default,,0,0,0,,I see now.\NThis was all a ruse.
+Dialogue: 0,0:13:45.49,0:13:49.24,Default,,0,0,0,,Your interest in joining us was merely\Npretext to get an audience with me.
+Dialogue: 0,0:13:50.50,0:13:52.00,Default,,0,0,0,,Arrest them!
+Dialogue: 0,0:13:59.26,0:14:00.76,Default,,0,0,0,,Please wait!
+Dialogue: 0,0:14:00.76,0:14:03.51,Default,,0,0,0,,We didn't come here for a fight.
+Dialogue: 0,0:14:04.01,0:14:07.51,Default,,0,0,0,,Headman of Plena,\NI came to tell you something.
+Dialogue: 0,0:14:07.76,0:14:10.51,Default,,0,0,0,,A-And what's that?
+Dialogue: 0,0:14:15.23,0:14:16.73,Default,,0,0,0,,Y-You're...
+Dialogue: 0,0:14:16.98,0:14:18.48,Default,,0,0,0,,Masa's headman?!
+Dialogue: 0,0:14:20.74,0:14:24.49,Default,,0,0,0,,Well, why not ask the man himself?
+Dialogue: 0,0:14:25.49,0:14:28.24,Default,,0,0,0,,Um, I think I have an idea.
+Dialogue: 0,0:14:28.99,0:14:30.74,Default,,0,0,0,,What is it?
+Dialogue: 0,0:14:31.50,0:14:35.51,Default,,0,0,0,,We'll arrange proof that the pact is fake.
+Dialogue: 0,0:14:37.54,0:14:40.42,Default,,0,0,0,,Wh-What nonsense is this?!
+Dialogue: 0,0:14:40.76,0:14:42.51,Default,,0,0,0,,Then, as we suspected...
+Dialogue: 0,0:14:42.51,0:14:45.76,Default,,0,0,0,,Indeed, I never signed this pact.
+Dialogue: 0,0:14:45.76,0:14:50.77,Default,,0,0,0,,We believe it's a forgery by\NPrince Vasmarque to deceive Plena.
+Dialogue: 0,0:14:51.27,0:14:54.27,Default,,0,0,0,,Disgusting!\NWhat a cheap trick!
+Dialogue: 0,0:14:54.52,0:14:58.73,Default,,0,0,0,,We want to pretend to change allegiances\Nto get Plena to see the light.
+Dialogue: 0,0:14:58.73,0:15:05.49,Default,,0,0,0,,Could you write us a letter condemning\Nthe pact as counterfeit, if you would?
+Dialogue: 0,0:15:06.74,0:15:10.24,Default,,0,0,0,,To forge the seal of Masa District...
+Dialogue: 0,0:15:10.24,0:15:11.99,Default,,0,0,0,,This is an absolute disgrace!
+Dialogue: 0,0:15:12.00,0:15:14.75,Default,,0,0,0,,I cannot abide such underhanded tactics!
+Dialogue: 0,0:15:16.00,0:15:20.51,Default,,0,0,0,,I'll visit Plena's headman\Nand reveal the truth myself!
+Dialogue: 0,0:15:21.26,0:15:24.26,Default,,0,0,0,,Masa's headman wants to come with us?!
+Dialogue: 0,0:15:26.26,0:15:27.76,Default,,0,0,0,,Headman of Plena!
+Dialogue: 0,0:15:29.01,0:15:32.01,Default,,0,0,0,,I did not sign that pact.
+Dialogue: 0,0:15:32.52,0:15:35.52,Default,,0,0,0,,That means it is a forgery.
+Dialogue: 0,0:15:35.52,0:15:39.23,Default,,0,0,0,,I have served Prince Couran from\Nthe beginning, and I will until the end.
+Dialogue: 0,0:15:39.98,0:15:42.23,Default,,0,0,0,,I am no turncoat!
+Dialogue: 0,0:15:42.99,0:15:45.49,Default,,0,0,0,,Now, I wish to ask you a question.
+Dialogue: 0,0:15:46.49,0:15:48.24,Default,,0,0,0,,Knowing what you do now,
+Dialogue: 0,0:15:48.24,0:15:52.49,Default,,0,0,0,,will you pursue your own ruin by\Ncontinuing to side with Prince Vasmarque?
+Dialogue: 0,0:15:54.75,0:15:58.50,Default,,0,0,0,,Now that I know of this treachery,\NI wish to side with Prince Couran.
+Dialogue: 0,0:15:59.00,0:16:02.25,Default,,0,0,0,,But... we still did\Nturn on him, for a time.
+Dialogue: 0,0:16:02.25,0:16:07.51,Default,,0,0,0,,Do you think Prince Couran\Nwill really take us back?
+Dialogue: 0,0:16:07.51,0:16:10.51,Default,,0,0,0,,Indeed, that won't be easy to do.
+Dialogue: 0,0:16:11.76,0:16:13.26,Default,,0,0,0,,Let me tell you one thing.
+Dialogue: 0,0:16:14.77,0:16:19.73,Default,,0,0,0,,Masa District is one of\Nthe most populous in all of Missian.
+Dialogue: 0,0:16:19.73,0:16:22.73,Default,,0,0,0,,That makes us a powerful domain.
+Dialogue: 0,0:16:22.73,0:16:27.48,Default,,0,0,0,,At the same time, it means\NI have more people to protect.
+Dialogue: 0,0:16:27.99,0:16:33.00,Default,,0,0,0,,I feel that, for their sake,\NI must win this war at any cost.
+Dialogue: 0,0:16:33.49,0:16:35.74,Default,,0,0,0,,I'm sure you felt the same way.
+Dialogue: 0,0:16:38.25,0:16:43.26,Default,,0,0,0,,Nevertheless, had you investigated this,\Nyou'd have seen it was all a trap.
+Dialogue: 0,0:16:43.75,0:16:46.75,Default,,0,0,0,,I cannot ignore how easily you were fooled!
+Dialogue: 0,0:16:50.51,0:16:52.76,Default,,0,0,0,,He has such a commanding presence.
+Dialogue: 0,0:16:52.76,0:16:55.51,Default,,0,0,0,,That's what it takes\Nto lead a large domain.
+Dialogue: 0,0:16:55.52,0:16:57.52,Default,,0,0,0,,I need to rise to that level.
+Dialogue: 0,0:16:57.77,0:17:01.98,Default,,0,0,0,,Still, it was Ars who brought\Nthe matter to my attention.
+Dialogue: 0,0:17:01.98,0:17:04.98,Default,,0,0,0,,Ars, I leave the decision to you.
+Dialogue: 0,0:17:05.73,0:17:07.48,Default,,0,0,0,,M-Me?!
+Dialogue: 0,0:17:12.49,0:17:16.49,Default,,0,0,0,,I agree that Plena's\Nheadman acted incautiously.
+Dialogue: 0,0:17:17.00,0:17:20.75,Default,,0,0,0,,But... everyone makes mistakes.
+Dialogue: 0,0:17:20.75,0:17:24.50,Default,,0,0,0,,I don't want to cut anyone\Nout for a single mistake.
+Dialogue: 0,0:17:25.00,0:17:26.75,Default,,0,0,0,,Perhaps it's naïve of me,
+Dialogue: 0,0:17:26.76,0:17:30.26,Default,,0,0,0,,but I'm just happy\Nwe could resolve this without fighting.
+Dialogue: 0,0:17:30.76,0:17:32.26,Default,,0,0,0,,Maybe it was meant to be.
+Dialogue: 0,0:17:32.26,0:17:35.01,Default,,0,0,0,,Let us become allies once more!
+Dialogue: 0,0:17:38.27,0:17:41.02,Default,,0,0,0,,I'm deeply grateful for your compassion.
+Dialogue: 0,0:17:41.02,0:17:45.73,Default,,0,0,0,,I promise to serve as best I can.
+Dialogue: 0,0:17:51.99,0:17:54.74,Default,,0,0,0,,Well, I believe that's that.
+Dialogue: 0,0:17:54.74,0:17:57.24,Default,,0,0,0,,There's nothing more to discuss.
+Dialogue: 0,0:17:59.00,0:18:02.00,Default,,0,0,0,,Now go inform Lumeire of this.
+Dialogue: 0,0:18:02.75,0:18:04.25,Default,,0,0,0,,I will!
+Dialogue: 0,0:18:04.25,0:18:05.00,Default,,0,0,0,,Um...
+Dialogue: 0,0:18:05.75,0:18:09.25,Default,,0,0,0,,Thank you so much for joining us today.
+Dialogue: 0,0:18:09.26,0:18:11.51,Default,,0,0,0,,I'm the one who should thank you.
+Dialogue: 0,0:18:11.51,0:18:16.52,Default,,0,0,0,,You saw through the enemy's plot and\Nresolved the situation without bloodshed.
+Dialogue: 0,0:18:16.76,0:18:20.01,Default,,0,0,0,,It seems Canarre has made a fine\Naddition to its leadership.
+Dialogue: 0,0:18:20.02,0:18:21.52,Default,,0,0,0,,I'll remember that!
+Dialogue: 0,0:18:21.77,0:18:23.52,Default,,0,0,0,,Thank you so much!
+Dialogue: 0,0:18:23.52,0:18:25.98,Default,,0,0,0,,Your acting was a bit on\Nthe wooden side, though.
+Dialogue: 0,0:18:26.73,0:18:28.23,Default,,0,0,0,,I'll try to work on that...
+Dialogue: 0,0:18:31.24,0:18:34.24,Default,,0,0,0,,That's the long and short of it.
+Dialogue: 0,0:18:34.74,0:18:41.25,Default,,0,0,0,,Plena's headman told to Prince Lumeire\Nhe'd support him unilaterally from now on.
+Dialogue: 0,0:18:42.25,0:18:45.25,Default,,0,0,0,,It also appears that\NPrince Vasmarque acquired
+Dialogue: 0,0:18:45.25,0:18:48.50,Default,,0,0,0,,large numbers of explosion magistones\Nfrom Plena District.
+Dialogue: 0,0:18:49.25,0:18:52.50,Default,,0,0,0,,He's frighteningly clever, isn't he?
+Dialogue: 0,0:18:53.76,0:18:54.76,Default,,0,0,0,,Prince Ars!
+Dialogue: 0,0:18:56.26,0:18:57.51,Default,,0,0,0,,Are you all right?
+Dialogue: 0,0:18:57.51,0:19:00.01,Default,,0,0,0,,So cold!\NIt's gotten quite chilly today.
+Dialogue: 0,0:19:03.27,0:19:06.48,Default,,0,0,0,,That's right!\NWinter's coming, isn't it?
+Dialogue: 0,0:19:08.73,0:19:09.98,Default,,0,0,0,,Prince Ars?
+Dialogue: 0,0:19:12.74,0:19:17.75,Default,,0,0,0,,Thanks to the two of you, we managed to\Nresolve this without anyone getting hurt.
+Dialogue: 0,0:19:17.74,0:19:20.49,Default,,0,0,0,,Again, you have my deepest thanks.
+Dialogue: 0,0:19:20.74,0:19:22.49,Default,,0,0,0,,Y-You think so?
+Dialogue: 0,0:19:23.25,0:19:25.25,Default,,0,0,0,,Is something weighing on your mind?
+Dialogue: 0,0:19:25.25,0:19:28.25,Default,,0,0,0,,Ah, no, it's nothing serious.
+Dialogue: 0,0:19:28.75,0:19:32.25,Default,,0,0,0,,I know what I have to do,\Nbut it's difficult to accomplish...
+Dialogue: 0,0:19:33.01,0:19:34.01,Default,,0,0,0,,Prince Ars?
+Dialogue: 0,0:19:38.01,0:19:40.22,Default,,0,0,0,,The headmen of Plena and Masa
+Dialogue: 0,0:19:40.68,0:19:43.52,Default,,0,0,0,,were desperate\Nto protect their domains and people.
+Dialogue: 0,0:19:43.52,0:19:48.23,Default,,0,0,0,,I have to become a strong Prince like them.
+Dialogue: 0,0:19:49.23,0:19:53.99,Default,,0,0,0,,If I didn't have you people, I would have\Nbeen powerless to influence the situation.
+Dialogue: 0,0:19:57.49,0:19:59.49,Default,,0,0,0,,You do have us, Prince Ars.
+Dialogue: 0,0:20:00.99,0:20:06.00,Default,,0,0,0,,No matter what enemy we face,\Nwe'll do everything we can to protect you.
+Dialogue: 0,0:20:07.00,0:20:14.01,Default,,0,0,0,,You need to do what you feel is right,\Nlike when you forgave Plena's headman.
+Dialogue: 0,0:20:14.51,0:20:17.76,Default,,0,0,0,,Thank you for your support, Rietz, Rosell.
+Dialogue: 0,0:20:17.76,0:20:19.51,Default,,0,0,0,,Prince Ars!
+Dialogue: 0,0:20:21.01,0:20:23.76,Default,,0,0,0,,A carriage just arrived...
+Dialogue: 0,0:20:27.52,0:20:30.73,Default,,0,0,0,,Prince Lumeire?\NWhat are you doing here?
+Dialogue: 0,0:20:30.73,0:20:33.73,Default,,0,0,0,,I'm sorry it took me\Nso long to visit, Raven.
+Dialogue: 0,0:20:36.24,0:20:37.99,Default,,0,0,0,,Thank you for coming.
+Dialogue: 0,0:20:38.49,0:20:44.00,Default,,0,0,0,,Raven, Prince Couran wishes to meet Ars.
+Dialogue: 0,0:20:43.99,0:20:44.74,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:45.50,0:20:47.50,Default,,0,0,0,,Prince Couran wants to meet me?!
+Dialogue: 0,0:20:47.50,0:20:51.25,Default,,0,0,0,,Th-The Prince of a nothing territory\Nlike me, meeting Prince Couran?!
+Dialogue: 0,0:20:51.25,0:20:54.00,Default,,0,0,0,,That's like a village leader\Nmeeting the prefectural governor!
+Dialogue: 0,0:20:54.25,0:20:59.01,Default,,0,0,0,,S-Surely a rural Prince like me is\Nunworthy of meeting Prince Couran...
+Dialogue: 0,0:20:59.76,0:21:02.51,Default,,0,0,0,,There's not something\Nelse going on, is there?
+Dialogue: 0,0:21:03.01,0:21:06.01,Default,,0,0,0,,I told Prince Couran\Nabout the recent incident.
+Dialogue: 0,0:21:06.02,0:21:08.77,Default,,0,0,0,,It seems he's taken\Nquite an interest in you.
+Dialogue: 0,0:21:09.27,0:21:12.23,Default,,0,0,0,,I... I see!\NVery well!
+Dialogue: 0,0:21:12.23,0:21:15.23,Default,,0,0,0,,I'll try to mentally prepare myself\Nfor when the day comes.
+Dialogue: 0,0:21:15.23,0:21:16.48,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:21:17.24,0:21:19.24,Default,,0,0,0,,We're going to see him now.
+Dialogue: 0,0:21:19.24,0:21:20.24,Default,,0,0,0,,Come along!
+Dialogue: 0,0:21:22.49,0:21:23.74,Default,,0,0,0,,Right now?!
+Dialogue: 0,0:21:23.74,0:21:24.57,Default,,0,0,0,,Yes!
+Dialogue: 0,0:21:24.66,0:21:27.25,Default,,0,0,0,,S-Surely this is all too sudden!
+Dialogue: 0,0:21:27.25,0:21:30.00,Default,,0,0,0,,I haven't even prepared tribute!
+Dialogue: 0,0:21:30.00,0:21:33.25,Default,,0,0,0,,Why are you hesitating?\NIt's your chance to move up in the world!
+Dialogue: 0,0:21:33.25,0:21:34.00,Default,,0,0,0,,You must go!
+Dialogue: 0,0:21:34.00,0:21:36.29,Default,,0,0,0,,It's a good chance\Nto gather intel on our allies!
+Dialogue: 0,0:21:36.34,0:21:37.51,Default,,0,0,0,,You've got to go!
+Dialogue: 0,0:21:42.76,0:21:45.01,Default,,0,0,0,,I shall gladly accompany you!
+Dialogue: 0,0:21:46.77,0:21:48.27,Default,,0,0,0,,On we go, then!
+Dialogue: 0,0:21:55.52,0:23:22.82,Default,,0,0,0,,[Title Song Playing]
+Dialogue: 0,0:23:25.49,0:23:27.24,Default,,0,0,0,,Listen to this, Charlotte!
+Dialogue: 0,0:23:27.24,0:23:30.28,Default,,0,0,0,,I'm about to meet Prince Couran,\Nthe possible next governor of Missian!
+Dialogue: 0,0:23:30.29,0:23:33.00,Default,,0,0,0,,Meaning you're going to a party\Nto eat delicious food?!
+Dialogue: 0,0:23:33.00,0:23:34.50,Default,,0,0,0,,Okay, I'm gonna get ready!
+Dialogue: 0,0:23:34.50,0:23:36.50,Default,,0,0,0,,I-I told the wrong person...
+Dialogue: 0,0:23:36.50,0:23:38.50,Default,,0,0,0,,Next time: "Couran Salamakhia"
+Dialogue: 0,0:23:38.50,0:23:40.00,Default,,0,0,0,,Whoops, I forgot "Lord"
